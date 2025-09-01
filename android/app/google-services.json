@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345025801907",
+    "project_id": "learn-flutter-with-ai",
+    "storage_bucket": "learn-flutter-with-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345025801907:android:2bdefa46a457e9d3784ac6",
+        "android_client_info": {
+          "package_name": "com.example.learn_flutter_with_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcI4_1uyZtRwbB7zJPyt1Hl4g9B7NnK3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
