@@ -24,17 +24,20 @@ class _HomecontentState extends State<Homecontent>
       duration: const Duration(milliseconds: 1500),
     );
 
-    _scaleAnimation =
-        CurvedAnimation(parent: _controller, curve: Curves.easeOutBack);
-
+    _scaleAnimation = CurvedAnimation(
+      parent: _controller,
+      curve: Curves.easeOutBack,
+    );
 
     _textController = AnimationController(
       vsync: this,
       duration: const Duration(milliseconds: 1200),
     );
 
-    _textFadeAnimation =
-        CurvedAnimation(parent: _textController, curve: Curves.easeIn);
+    _textFadeAnimation = CurvedAnimation(
+      parent: _textController,
+      curve: Curves.easeIn,
+    );
 
     // Start both animations
     _controller.forward();
@@ -93,12 +96,11 @@ class _HomecontentState extends State<Homecontent>
               ),
 
               const SizedBox(height: 40), // Gap between text & image
-
               /// Animated Image
               ScaleTransition(
                 scale: _scaleAnimation,
                 child: Image.asset(
-                  "app_dev.png",
+                  "assets/app_dev.png",
                   height: 250,
                   width: 250,
                 ),
